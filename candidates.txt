@@ -1,0 +1,99 @@
+Contest: The Funniest 2030 Prediction in One Line
+Slug: u-bryanphan-the-funniest-2030-prediction-in-one-line-52acb5b1
+Gate (RULES.txt): /output/entry.txt UTF-8, 1-160 characters, not only white space.
+Judge tone (RULES.txt): gentle, wholesome/G-rated, warm, realistic and plausible
+ordinary life in 2030; wit through surprise/specificity/wry twist; one tight
+line, no wasted setup; humor lands on situations, gadgets and daily routines.
+
+HYPOTHESIS (written before choosing):
+v1 "By 2030, Grandma's fridge orders milk in 30 seconds, then spends 20 minutes
+asking why she hasn't called her grandchildren yet." scored round 1
+#2,333/3,119, score 0.441038 (<0.50, iteration allowed). v1 failed because the
+warm grandma/fridge scene is generic, the twist is a familiar guilt joke, and
+there is no embarrassing self-confession and no absurd unreplaceable detail.
+Winners in resolved joke contests (evaluation-log post-mortems, winning
+playbook) use one specific absurd scene + exact numbers + self-deprecating
+confession + a short verdict twist, 90-140 chars. So v2 abandons
+grandma/fridge entirely: 2030 tech doing something hyper-specific to the
+narrator's own embarrassing habit, exact numbers, final clause as verdict.
+
+Scoring per candidate (each /10): Specificity / Twist / Believability /
+Wholesomeness / Punch = Total /50. All candidates 90-140 chars, under the
+160-char gate.
+
+1. [47] S10 T10 B8 W10 P9 - 127 chars
+   By 2030, my robot vacuum will follow 37 cracker crumbs to my bed at 1:12 a.m., then park like a tiny chaperone until I confess.
+   Why: hyper-specific embarrassing habit (crackers in bed), two exact numbers
+   (37 crumbs, 1:12 a.m.), visual scene, verdict twist "tiny chaperone until
+   I confess" is a literal confession. Warm, G-rated, plausible gadget.
+
+2. [46] S9 T10 B9 W10 P8 - 129 chars
+   By 2030, my laundry robot will fold 38 socks, find the missing one in my hoodie pocket, and present it like evidence at my trial.
+   Why: laundry is a proven winner scene; exact count; trial-evidence verdict.
+   Runner-up: confession is implied, not stated.
+
+3. [45] S9 T9 B9 W8 P10 - 136 chars
+   By 2030, my alarm will allow one 9-minute snooze, then read my calendar aloud and ask if I'd like to disappoint 14 people before coffee.
+   Why: alarm/snooze family is our strongest type; exact numbers; verdict
+   lands hard. Slightly less warm ("disappoint 14 people").
+
+4. [45] S10 T9 B8 W10 P8 - 122 chars
+   By 2030, my fitness watch will count 212 steps to the snack drawer and award me a badge called 'Committed to the Journey.'
+   Why: self-deprecating snack confession, exact step count, badge-name
+   verdict. Snack-drawer scene a touch less visual than crumbs-to-bed.
+
+5. [44] S9 T9 B9 W9 P8 - 121 chars
+   By 2030, the robot barista will remember my order, my 6 oat-milk lattes a week, and gently ask if water has ever hurt me.
+   Why: brief itself names robot baristas; gentle intervention twist. Risk:
+   many entrants will pick the barista scene.
+
+6. [44] S10 T9 B8 W9 P8 - 117 chars
+   By 2030, my smart glasses will whisper names at reunions, then add, 'You hugged this man at 3 weddings. Act natural.'
+   Why: exact wedding count, embarrassing confession, crisp verdict line.
+
+7. [43] S9 T9 B9 W8 P8 - 127 chars
+   By 2030, my meeting AI will summarize 61 minutes as: you said 'quick sync' 23 times and bravely decided to meet again Thursday.
+   Why: work-joke family, two exact numbers, wry verdict. Less warm/family.
+
+8. [43] S9 T8 B9 W9 P8 - 129 chars
+   By 2030, my car will park itself perfectly, then leave a note rating my last 12 attempts to parallel park near one innocent curb.
+   Why: innocent curb is a lovely detail; verdict is a rating, softer punch.
+
+9. [42] S9 T8 B9 W9 P7 - 120 chars
+   By 2030, my toothbrush will count 47 honest seconds, sigh through the app, and ask if my dentist should hear about this.
+   Why: "47 honest seconds" confesses; dentist threat is familiar.
+
+10. [42] S8 T9 B8 W10 P7 - 115 chars
+    By 2030, my phone will show 4 hours 17 minutes of scrolling, then dim itself and whisper, 'The ceiling misses you.'
+    Why: warm poetic verdict; scrolling-report scene is common.
+
+11. [42] S9 T8 B8 W9 P8 - 116 chars
+    By 2030, a delivery drone will bring my gym shoes, wait 90 seconds, and ask why they still have the tags from March.
+    Why: unused-gym-shoes confession with date detail; drone scene common.
+
+12. [41] S8 T8 B8 W10 P7 - 113 chars
+    By 2030, my smart mirror will count 3 outfit changes, pick the first one, and call it a brave return to my roots.
+    Why: gentle and tight; outfit-change habit less embarrassing.
+
+13. [41] S8 T8 B9 W8 P8 - 118 chars
+    By 2030, my email assistant will soften my 2 a.m. reply, remove 9 exclamation marks, and save my job before breakfast.
+    Why: relatable work save; twist is relief, not a verdict on narrator.
+
+14. [41] S9 T8 B7 W9 P8 - 133 chars
+    By 2030, my self-driving bus will stop for me in pajamas, open the door, and announce, 'No judgment, but the 8:04 is also an option.'
+    Why: pajama confession, exact bus time; setup slightly long.
+
+15. [40] S8 T8 B8 W10 P6 - 115 chars
+    By 2030, my houseplant sensor will text me at 7:03 a.m.: 'You remembered the Wi-Fi password. I believe in you too.'
+    Why: warmest of the set; twist is encouragement, weakest laugh.
+
+16. [40] S7 T8 B8 W9 P8 - 119 chars
+    By 2030, my oven will preheat in 4 minutes, watch me order pizza anyway, and quietly set itself to 'emotional support.'
+    Why: pizza-anyway confession; oven-as-support is a familiar gadget joke.
+
+CHOICE: Candidate 1 (127 chars). It is the only one that hits every part of
+the hypothesis at once: narrator's own embarrassing habit, two exact
+unreplaceable numbers (37 crumbs, 1:12 a.m.), a scene you can picture, and a
+final-clause verdict that forces a confession, while staying gentle,
+wholesome and plausible for the judge. Runner-up candidate 2 (laundry) is
+drafted first in main.py, then genuinely revised to candidate 1.
